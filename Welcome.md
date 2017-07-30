@@ -8,3 +8,5 @@ Welcome to the 2nd-test wiki!
 lfqjsm
 qmldfqjs
 mljfqsmd
+
+[Related topics](https://github.com/puvezevicking/2nd-test/wiki/Related)
